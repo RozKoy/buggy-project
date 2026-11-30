@@ -185,47 +185,47 @@
 
     $contents = [
         [
-            'img' => '/media/element/tracks/img-1.png',
+            'img' => '/media/element/tracks/img-1.webp',
             'title' => 'Ready for the Start?',
             'desc' => 'Your adventure begins the moment you step into our Basecamp. Following quick Registration and issuance of complete Safety Gear, our professional Guide will provide a comprehensive Safety Briefing. Learn how to conquer the tracks, master hand signals, and get ready to drive!',
         ],
         [
-            'img' => '/media/element/tracks/img-2.png',
+            'img' => '/media/element/tracks/img-2.webp',
             'title' => 'Gravel Roads',
             'desc' => "This track serves as the ideal warm-up. It allows you to feel the Buggy's handling, test the brakes, and adjust to the steering controls before facing the more challenging mud and jungle sections.",
         ],
         [
-            'img' => '/media/element/tracks/img-3.png',
+            'img' => '/media/element/tracks/img-3.webp',
             'title' => 'Donut Track',
             'desc' => 'This is the Freestyle Zone! Once you are comfortable driving, this track provides a unique (and safe, under guide supervision) opportunity to attempt brief spins or turning maneuvers (like a donut). It adds an element of maximum adrenaline fun that makes your photos and videos stand out.',
         ],
         [
-            'img' => '/media/element/tracks/img-4.png',
+            'img' => '/media/element/tracks/img-4.webp',
             'title' => 'Jungle Track',
             'desc' => 'You will feel completely cut off from civilization. This is the authentic off-road experience. Feel the sensation as your Buggy struggles up and down slopes between the trees, providing a beautiful yet challenging cinematic backdrop.',
         ],
         [
-            'img' => '/media/element/tracks/img-5.png',
+            'img' => '/media/element/tracks/img-5.webp',
             'title' => 'Ricefield Track',
             'desc' => 'This is the "Scenic Pause". It offers a stunning contrast between the mud on your vehicle and the soothing bright green of the iconic Balinese rice fields. This track provides a perfect moment to take a breath and capture the authentic cultural beauty of Bali.',
         ],
         [
-            'img' => '/media/element/tracks/img-6.png',
+            'img' => '/media/element/tracks/img-6.webp',
             'title' => 'Mud Track',
             'desc' => 'This is the real off-road challenge. You must exert your driving skills to maintain traction and prevent your Buggy from slipping or getting stuck. The sense of satisfaction after successfully navigating this thick, muddy track is a rewarding adrenaline rush in itself.',
         ],
         [
-            'img' => '/media/element/tracks/img-7.png',
+            'img' => '/media/element/tracks/img-7.webp',
             'title' => 'Crocodile Cave',
             'desc' => "This track adds an element of exploration and mystery. It's an iconic spot that gives the adventure an Indiana Jones feel. It is usually a great place to stop, admire the natural uniqueness, and take a dramatic photo.",
         ],
         [
-            'img' => '/media/element/tracks/img-8.png',
+            'img' => '/media/element/tracks/img-8.webp',
             'title' => 'Puddles Track',
             'desc' => 'Get ready to get soaked! This is a source of laughter and excitement. The thrill of hitting large pools of water at speed, resulting in spectacular water and mud splashes, is one of the most entertaining and Instagenic moments of the entire adventure.',
         ],
         [
-            'img' => '/media/element/tracks/img-9.png',
+            'img' => '/media/element/tracks/img-9.webp',
             'title' => 'River Bathing & Natural Waterfall Oasis',
             'desc' => 'Immerse yourself in our exclusive River Bathing Area. Trade engine noise for the soothing rush of water as you float lazily down the crystal-clear river on an inner tube. Relax your muscles against the stunning backdrop of a Natural Waterfall. ',
         ],
@@ -234,7 +234,7 @@
 
 @section('content')
     <x-hero-image
-        image="{{ asset('media/element/our-tracks.jpg') }}"
+        image="{{ asset('media/element/our-tracks.webp') }}"
         alt="Buggy Ride">
         <div class="relative my-auto flex w-full max-w-screen-2xl flex-col items-center justify-center gap-4 p-6 sm:gap-8 md:gap-10 lg:gap-12 xl:gap-14">
             <h1 class="text-center text-3xl font-extrabold sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl">

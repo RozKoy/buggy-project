@@ -1,7 +1,7 @@
 @extends('layouts.guest.app')
 
 @section('content')
-    <x-hero-image image="{{ asset('media/element/bg-activity-packages.png') }}" alt="Buggy Ride">
+    <x-hero-image image="{{ asset('media/element/bg-activity-packages.webp') }}" alt="Buggy Ride">
         <div class="relative my-auto flex w-full max-w-screen-2xl flex-col items-center justify-center gap-4 p-6 sm:gap-8 md:gap-10 lg:gap-12 xl:gap-14">
             <h1 class="text-center text-2xl font-extrabold sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl">
                 Activity Packages
