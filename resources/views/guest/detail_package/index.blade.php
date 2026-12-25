@@ -56,7 +56,7 @@
     <div class="w-full bg-white">
         <div class="mx-auto flex w-full max-w-screen-2xl flex-wrap-reverse items-start gap-8 px-6 py-14 lg:py-20 xl:flex-nowrap">
             <div class="w-full text-black">
-                <img src="/storage/{{ $package->image }}" alt="" class="w-full rounded-2xl">
+                <img src="/storage/{{ $package->image }}" class="w-full rounded-2xl" alt="">
                 <div class="py-10">
                     {!! $package->description !!}
                 </div>
@@ -81,22 +81,22 @@
                         toWa() {
                             if (this.name && this.nationality && this.email && this.whatsapp && this.guests && this.activity && this.packages && this.date && this.time) {
                                 const message = `Hello *Buggy Bali Adventure*!
-                    I would like to make an activity booking. Here are the details:
+                                                                                I would like to make an activity booking. Here are the details:
 
-                    *Booking Details*:
+                                                                                *Booking Details*:
 
-                    *Name*: ${this.name}
-                    *Nationality*: ${this.nationality}
-                    *Email*: ${this.email}
-                    *WhatsApp*: ${this.whatsapp}
-                    *Number of Guests*: ${this.guests}
-                    *Activity*: ${this.activity}
-                    *Number of Packages*: ${this.packages}
-                    *Date*: ${this.date}
-                    *Time*: ${this.time}
+                                                                                *Name*: ${this.name}
+                                                                                *Nationality*: ${this.nationality}
+                                                                                *Email*: ${this.email}
+                                                                                *WhatsApp*: ${this.whatsapp}
+                                                                                *Number of Guests*: ${this.guests}
+                                                                                *Activity*: ${this.activity}
+                                                                                *Number of Packages*: ${this.packages}
+                                                                                *Date*: ${this.date}
+                                                                                *Time*: ${this.time}
 
-                    Please confirm the availability.
-                    Thank you :)`;
+                                                                                Please confirm the availability.
+                                                                                Thank you :)`;
 
                                 const a = document.createElement('a');
                                 a.href = `https://wa.me/{{ $phone_number }}?text=${encodeURIComponent(message)}`;
@@ -108,60 +108,51 @@
                     }">
                         <div class="grid md:grid-cols-2 md:gap-6">
                             <div class="group relative z-0 mb-5 w-full">
-                                <input type="text" x-model="name" name="name" id="name" class="peer block w-full appearance-none border-0 border-b-2 border-gray-300 bg-transparent px-0 py-2.5 text-sm text-gray-900 focus:border-blue-600 focus:outline-none focus:ring-0 dark:border-gray-600 dark:text-white dark:focus:border-blue-500" placeholder=" " required />
-                                <label for="name"
-                                    class="absolute top-3 -z-10 origin-[0] -translate-y-6 scale-75 transform text-sm text-gray-500 duration-300 peer-placeholder-shown:translate-y-0 peer-placeholder-shown:scale-100 peer-focus:start-0 peer-focus:-translate-y-6 peer-focus:scale-75 peer-focus:font-medium peer-focus:text-blue-600 dark:text-gray-400 peer-focus:dark:text-blue-500 rtl:peer-focus:translate-x-1/4">Name</label>
+                                <input id="name" type="text" name="name" class="peer block w-full appearance-none border-0 border-b-2 border-gray-300 bg-transparent px-0 py-2.5 text-sm text-gray-900 focus:border-blue-600 focus:outline-none focus:ring-0 dark:border-gray-600 dark:text-white dark:focus:border-blue-500" placeholder=" " required x-model="name" />
+                                <label for="name" class="absolute top-3 -z-10 origin-[0] -translate-y-6 scale-75 transform text-sm text-gray-500 duration-300 peer-placeholder-shown:translate-y-0 peer-placeholder-shown:scale-100 peer-focus:start-0 peer-focus:-translate-y-6 peer-focus:scale-75 peer-focus:font-medium peer-focus:text-blue-600 dark:text-gray-400 peer-focus:dark:text-blue-500 rtl:peer-focus:translate-x-1/4">Name</label>
                             </div>
                             <div class="group relative z-0 mb-5 w-full">
-                                <input type="text" x-model="nationality" name="nationality" id="nationality" class="peer block w-full appearance-none border-0 border-b-2 border-gray-300 bg-transparent px-0 py-2.5 text-sm text-gray-900 focus:border-blue-600 focus:outline-none focus:ring-0 dark:border-gray-600 dark:text-white dark:focus:border-blue-500" placeholder=" " required />
-                                <label for="nationality"
-                                    class="absolute top-3 -z-10 origin-[0] -translate-y-6 scale-75 transform text-sm text-gray-500 duration-300 peer-placeholder-shown:translate-y-0 peer-placeholder-shown:scale-100 peer-focus:start-0 peer-focus:-translate-y-6 peer-focus:scale-75 peer-focus:font-medium peer-focus:text-blue-600 dark:text-gray-400 peer-focus:dark:text-blue-500 rtl:peer-focus:translate-x-1/4">Nationality</label>
+                                <input id="nationality" type="text" name="nationality" class="peer block w-full appearance-none border-0 border-b-2 border-gray-300 bg-transparent px-0 py-2.5 text-sm text-gray-900 focus:border-blue-600 focus:outline-none focus:ring-0 dark:border-gray-600 dark:text-white dark:focus:border-blue-500" placeholder=" " required x-model="nationality" />
+                                <label for="nationality" class="absolute top-3 -z-10 origin-[0] -translate-y-6 scale-75 transform text-sm text-gray-500 duration-300 peer-placeholder-shown:translate-y-0 peer-placeholder-shown:scale-100 peer-focus:start-0 peer-focus:-translate-y-6 peer-focus:scale-75 peer-focus:font-medium peer-focus:text-blue-600 dark:text-gray-400 peer-focus:dark:text-blue-500 rtl:peer-focus:translate-x-1/4">Nationality</label>
                             </div>
                         </div>
                         <div class="group relative z-0 mb-5 w-full">
-                            <input type="email" x-model="email" name="email" id="email" class="peer block w-full appearance-none border-0 border-b-2 border-gray-300 bg-transparent px-0 py-2.5 text-sm text-gray-900 focus:border-blue-600 focus:outline-none focus:ring-0 dark:border-gray-600 dark:text-white dark:focus:border-blue-500" placeholder=" " required />
-                            <label for="email"
-                                class="absolute top-3 -z-10 origin-[0] -translate-y-6 scale-75 transform text-sm text-gray-500 duration-300 peer-placeholder-shown:translate-y-0 peer-placeholder-shown:scale-100 peer-focus:start-0 peer-focus:-translate-y-6 peer-focus:scale-75 peer-focus:font-medium peer-focus:text-blue-600 dark:text-gray-400 peer-focus:dark:text-blue-500 rtl:peer-focus:left-auto rtl:peer-focus:translate-x-1/4">Email</label>
+                            <input id="email" type="email" name="email" class="peer block w-full appearance-none border-0 border-b-2 border-gray-300 bg-transparent px-0 py-2.5 text-sm text-gray-900 focus:border-blue-600 focus:outline-none focus:ring-0 dark:border-gray-600 dark:text-white dark:focus:border-blue-500" placeholder=" " required x-model="email" />
+                            <label for="email" class="absolute top-3 -z-10 origin-[0] -translate-y-6 scale-75 transform text-sm text-gray-500 duration-300 peer-placeholder-shown:translate-y-0 peer-placeholder-shown:scale-100 peer-focus:start-0 peer-focus:-translate-y-6 peer-focus:scale-75 peer-focus:font-medium peer-focus:text-blue-600 dark:text-gray-400 peer-focus:dark:text-blue-500 rtl:peer-focus:left-auto rtl:peer-focus:translate-x-1/4">Email</label>
                         </div>
                         <div class="grid md:grid-cols-2 md:gap-6">
                             <div class="group relative z-0 mb-5 w-full">
-                                <input type="tel" x-model="whatsapp" name="whatsapp" id="whatsapp" class="peer block w-full appearance-none border-0 border-b-2 border-gray-300 bg-transparent px-0 py-2.5 text-sm text-gray-900 focus:border-blue-600 focus:outline-none focus:ring-0 dark:border-gray-600 dark:text-white dark:focus:border-blue-500" placeholder=" " required />
-                                <label for="whatsapp"
-                                    class="absolute top-3 -z-10 origin-[0] -translate-y-6 scale-75 transform text-sm text-gray-500 duration-300 peer-placeholder-shown:translate-y-0 peer-placeholder-shown:scale-100 peer-focus:start-0 peer-focus:-translate-y-6 peer-focus:scale-75 peer-focus:font-medium peer-focus:text-blue-600 dark:text-gray-400 peer-focus:dark:text-blue-500 rtl:peer-focus:translate-x-1/4">Whatsapp</label>
+                                <input id="whatsapp" type="tel" name="whatsapp" class="peer block w-full appearance-none border-0 border-b-2 border-gray-300 bg-transparent px-0 py-2.5 text-sm text-gray-900 focus:border-blue-600 focus:outline-none focus:ring-0 dark:border-gray-600 dark:text-white dark:focus:border-blue-500" placeholder=" " required x-model="whatsapp" />
+                                <label for="whatsapp" class="absolute top-3 -z-10 origin-[0] -translate-y-6 scale-75 transform text-sm text-gray-500 duration-300 peer-placeholder-shown:translate-y-0 peer-placeholder-shown:scale-100 peer-focus:start-0 peer-focus:-translate-y-6 peer-focus:scale-75 peer-focus:font-medium peer-focus:text-blue-600 dark:text-gray-400 peer-focus:dark:text-blue-500 rtl:peer-focus:translate-x-1/4">Whatsapp</label>
                             </div>
                             <div class="group relative z-0 mb-5 w-full">
-                                <input type="number" x-model="guests" name="number_of_guest" id="number_of_guest" class="peer block w-full appearance-none border-0 border-b-2 border-gray-300 bg-transparent px-0 py-2.5 text-sm text-gray-900 focus:border-blue-600 focus:outline-none focus:ring-0 dark:border-gray-600 dark:text-white dark:focus:border-blue-500" placeholder=" " required />
-                                <label for="number_of_guest"
-                                    class="absolute top-3 -z-10 origin-[0] -translate-y-6 scale-75 transform text-sm text-gray-500 duration-300 peer-placeholder-shown:translate-y-0 peer-placeholder-shown:scale-100 peer-focus:start-0 peer-focus:-translate-y-6 peer-focus:scale-75 peer-focus:font-medium peer-focus:text-blue-600 dark:text-gray-400 peer-focus:dark:text-blue-500 rtl:peer-focus:translate-x-1/4">Number
+                                <input id="number_of_guest" type="number" name="number_of_guest" class="peer block w-full appearance-none border-0 border-b-2 border-gray-300 bg-transparent px-0 py-2.5 text-sm text-gray-900 focus:border-blue-600 focus:outline-none focus:ring-0 dark:border-gray-600 dark:text-white dark:focus:border-blue-500" placeholder=" " required x-model="guests" />
+                                <label for="number_of_guest" class="absolute top-3 -z-10 origin-[0] -translate-y-6 scale-75 transform text-sm text-gray-500 duration-300 peer-placeholder-shown:translate-y-0 peer-placeholder-shown:scale-100 peer-focus:start-0 peer-focus:-translate-y-6 peer-focus:scale-75 peer-focus:font-medium peer-focus:text-blue-600 dark:text-gray-400 peer-focus:dark:text-blue-500 rtl:peer-focus:translate-x-1/4">Number
                                     of Guest</label>
                             </div>
                         </div>
                         <div class="grid md:grid-cols-2 md:gap-6">
                             <div class="group relative z-0 mb-5 w-full">
-                                <input type="text" x-model="activity" name="activity" id="activity" class="peer block w-full appearance-none border-0 border-b-2 border-gray-300 bg-transparent px-0 py-2.5 text-sm text-gray-900 focus:border-blue-600 focus:outline-none focus:ring-0 dark:border-gray-600 dark:text-white dark:focus:border-blue-500" placeholder="" disabled />
-                                <label for="activity"
-                                    class="absolute top-3 -z-10 origin-[0] -translate-y-6 scale-75 transform text-sm text-gray-500 duration-300 peer-placeholder-shown:translate-y-0 peer-placeholder-shown:scale-100 peer-focus:start-0 peer-focus:-translate-y-6 peer-focus:scale-75 peer-focus:font-medium peer-focus:text-blue-600 dark:text-gray-400 peer-focus:dark:text-blue-500 rtl:peer-focus:translate-x-1/4">Activity</label>
+                                <input id="activity" type="text" name="activity" class="peer block w-full appearance-none border-0 border-b-2 border-gray-300 bg-transparent px-0 py-2.5 text-sm text-gray-900 focus:border-blue-600 focus:outline-none focus:ring-0 dark:border-gray-600 dark:text-white dark:focus:border-blue-500" placeholder="" disabled x-model="activity" />
+                                <label for="activity" class="absolute top-3 -z-10 origin-[0] -translate-y-6 scale-75 transform text-sm text-gray-500 duration-300 peer-placeholder-shown:translate-y-0 peer-placeholder-shown:scale-100 peer-focus:start-0 peer-focus:-translate-y-6 peer-focus:scale-75 peer-focus:font-medium peer-focus:text-blue-600 dark:text-gray-400 peer-focus:dark:text-blue-500 rtl:peer-focus:translate-x-1/4">Activity</label>
                             </div>
                             <div class="group relative z-0 mb-5 w-full">
-                                <input type="number" x-model="packages" name="number_of_package" id="number_of_package" class="peer block w-full appearance-none border-0 border-b-2 border-gray-300 bg-transparent px-0 py-2.5 text-sm text-gray-900 focus:border-blue-600 focus:outline-none focus:ring-0 dark:border-gray-600 dark:text-white dark:focus:border-blue-500" placeholder=" " required />
-                                <label for="number_of_package"
-                                    class="absolute top-3 -z-10 origin-[0] -translate-y-6 scale-75 transform text-sm text-gray-500 duration-300 peer-placeholder-shown:translate-y-0 peer-placeholder-shown:scale-100 peer-focus:start-0 peer-focus:-translate-y-6 peer-focus:scale-75 peer-focus:font-medium peer-focus:text-blue-600 dark:text-gray-400 peer-focus:dark:text-blue-500 rtl:peer-focus:translate-x-1/4">Number
+                                <input id="number_of_package" type="number" name="number_of_package" class="peer block w-full appearance-none border-0 border-b-2 border-gray-300 bg-transparent px-0 py-2.5 text-sm text-gray-900 focus:border-blue-600 focus:outline-none focus:ring-0 dark:border-gray-600 dark:text-white dark:focus:border-blue-500" placeholder=" " required x-model="packages" />
+                                <label for="number_of_package" class="absolute top-3 -z-10 origin-[0] -translate-y-6 scale-75 transform text-sm text-gray-500 duration-300 peer-placeholder-shown:translate-y-0 peer-placeholder-shown:scale-100 peer-focus:start-0 peer-focus:-translate-y-6 peer-focus:scale-75 peer-focus:font-medium peer-focus:text-blue-600 dark:text-gray-400 peer-focus:dark:text-blue-500 rtl:peer-focus:translate-x-1/4">Number
                                     of Package</label>
                             </div>
                         </div>
                         <div class="grid md:grid-cols-2 md:gap-6">
                             <div class="group relative z-0 mb-5 w-full">
-                                <input type="date" x-model="date" name="date" id="date" class="peer block w-full appearance-none border-0 border-b-2 border-gray-300 bg-transparent px-0 py-2.5 text-sm text-gray-900 focus:border-blue-600 focus:outline-none focus:ring-0 dark:border-gray-600 dark:text-white dark:focus:border-blue-500" placeholder="" required />
-                                <label for="date"
-                                    class="absolute top-3 -z-10 origin-[0] -translate-y-6 scale-75 transform text-sm text-gray-500 duration-300 peer-placeholder-shown:translate-y-0 peer-placeholder-shown:scale-100 peer-focus:start-0 peer-focus:-translate-y-6 peer-focus:scale-75 peer-focus:font-medium peer-focus:text-blue-600 dark:text-gray-400 peer-focus:dark:text-blue-500 rtl:peer-focus:translate-x-1/4">Date</label>
+                                <input id="date" type="date" name="date" class="peer block w-full appearance-none border-0 border-b-2 border-gray-300 bg-transparent px-0 py-2.5 text-sm text-gray-900 focus:border-blue-600 focus:outline-none focus:ring-0 dark:border-gray-600 dark:text-white dark:focus:border-blue-500" placeholder="" required x-model="date" />
+                                <label for="date" class="absolute top-3 -z-10 origin-[0] -translate-y-6 scale-75 transform text-sm text-gray-500 duration-300 peer-placeholder-shown:translate-y-0 peer-placeholder-shown:scale-100 peer-focus:start-0 peer-focus:-translate-y-6 peer-focus:scale-75 peer-focus:font-medium peer-focus:text-blue-600 dark:text-gray-400 peer-focus:dark:text-blue-500 rtl:peer-focus:translate-x-1/4">Date</label>
                             </div>
                             <div class="group relative z-0 mb-5 w-full">
-                                <input type="time" x-model="time" name="time" id="time" class="peer block w-full appearance-none border-0 border-b-2 border-gray-300 bg-transparent px-0 py-2.5 text-sm text-gray-900 focus:border-blue-600 focus:outline-none focus:ring-0 dark:border-gray-600 dark:text-white dark:focus:border-blue-500" placeholder=" " required />
-                                <label for="time"
-                                    class="absolute top-3 -z-10 origin-[0] -translate-y-6 scale-75 transform text-sm text-gray-500 duration-300 peer-placeholder-shown:translate-y-0 peer-placeholder-shown:scale-100 peer-focus:start-0 peer-focus:-translate-y-6 peer-focus:scale-75 peer-focus:font-medium peer-focus:text-blue-600 dark:text-gray-400 peer-focus:dark:text-blue-500 rtl:peer-focus:translate-x-1/4">Time</label>
+                                <input id="time" type="time" name="time" class="peer block w-full appearance-none border-0 border-b-2 border-gray-300 bg-transparent px-0 py-2.5 text-sm text-gray-900 focus:border-blue-600 focus:outline-none focus:ring-0 dark:border-gray-600 dark:text-white dark:focus:border-blue-500" placeholder=" " required x-model="time" />
+                                <label for="time" class="absolute top-3 -z-10 origin-[0] -translate-y-6 scale-75 transform text-sm text-gray-500 duration-300 peer-placeholder-shown:translate-y-0 peer-placeholder-shown:scale-100 peer-focus:start-0 peer-focus:-translate-y-6 peer-focus:scale-75 peer-focus:font-medium peer-focus:text-blue-600 dark:text-gray-400 peer-focus:dark:text-blue-500 rtl:peer-focus:translate-x-1/4">Time</label>
                             </div>
                         </div>
-                        <button type="submit" x-on:click="toWa()" class="w-full rounded-xl bg-black p-4 text-center font-semibold uppercase text-white">Book Your Adventure</button>
+                        <button type="submit" class="w-full rounded-xl bg-black p-4 text-center font-semibold uppercase text-white" x-on:click="toWa()">Book Your Adventure</button>
                     </form>
                 </div>
             </div>
@@ -202,10 +193,10 @@
                     <img src="/media/icon/food.svg" alt="">
                     <p>Lunch</p>
                 </div>
-                <div class="flex items-center gap-1.5">
+                {{-- <div class="flex items-center gap-1.5">
                     <img src="/media/icon/float.svg" alt="">
                     <p>Floating Boat for River Bathing</p>
-                </div>
+                </div> --}}
             </div>
         </div>
 
@@ -231,9 +222,9 @@
                 <li>
                     Track: Crocodile Cave, Water Pits, Rice Fields, Mud, Circuit, Fun Speed, Jungle.
                 </li>
-                <li>
+                {{-- <li>
                     Bathing in a river with a floating boat, with views of a natural mini waterfall, canyons, and centuries-old springs and caves.
-                </li>
+                </li> --}}
             </ul>
         </div>
 
@@ -304,13 +295,13 @@
 
                                 <template x-for="item in chunk" :key="item.id">
                                     <div class="overflow-hidden rounded bg-white/25 shadow">
-                                        <img x-bind:src="`/storage/${item.image}`" loading="lazy" class="h-48 w-full object-cover">
+                                        <img class="h-48 w-full object-cover" x-bind:src="`/storage/${item.image}`" loading="lazy">
                                     </div>
                                 </template>
                             </div>
                         </template>
                     </div>
-                    <button @click="prev()" class="group absolute left-0 top-1/2 -translate-y-1/2">
+                    <button class="group absolute left-0 top-1/2 -translate-y-1/2" @click="prev()">
                         <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/30 group-hover:bg-white/50 group-focus:outline-none group-focus:ring-4 group-focus:ring-white dark:bg-gray-800/30 dark:group-hover:bg-gray-800/60 dark:group-focus:ring-gray-800/70">
                             <svg class="h-4 w-4 text-white dark:text-gray-800 rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
                                 <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 1 1 5l4 4" />
@@ -318,7 +309,7 @@
                             <span class="sr-only">Previous</span>
                         </span>
                     </button>
-                    <button @click="next()" class="group absolute right-0 top-1/2 -translate-y-1/2">
+                    <button class="group absolute right-0 top-1/2 -translate-y-1/2" @click="next()">
                         <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/30 group-hover:bg-white/50 group-focus:outline-none group-focus:ring-4 group-focus:ring-white dark:bg-gray-800/30 dark:group-hover:bg-gray-800/60 dark:group-focus:ring-gray-800/70">
                             <svg class="h-4 w-4 text-white dark:text-gray-800 rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
                                 <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 9 4-4-4-4" />

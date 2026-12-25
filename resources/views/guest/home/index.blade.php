@@ -152,7 +152,7 @@
                         </li>
                     </ul>
                 </div>
-                <div class="flex min-w-72 flex-1 flex-col items-center border-4 border-[#C8A565] p-5">
+                {{-- <div class="flex min-w-72 flex-1 flex-col items-center border-4 border-[#C8A565] p-5">
                     <p class="text-center text-lg font-bold md:text-xl">River Bathing Experience</p>
                     <div class="my-10 aspect-square w-36">
                         <svg class="object-cover" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
@@ -169,7 +169,7 @@
                         After your ride, relax in the river with a floating boat while enjoying Natural waterfall, Fresh
                         spring water, Hidden canyon & Ancient cave
                     </p>
-                </div>
+                </div> --}}
                 <div class="flex min-w-72 flex-1 flex-col items-center border-4 border-[#C8A565] p-5">
                     <p class="text-center text-lg font-bold md:text-xl">Protected Adventure</p>
                     <div class="my-10 aspect-square w-36">
